@@ -2,192 +2,708 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="The official portfolio of Bada Tomiwa Timothy — web developer, entrepreneur, digital marketer, student leader and peer tutor.">
-  <meta name="author" content="Bada Tomiwa Timothy">
-  <meta name="theme-color" content="#090909">
-  <meta property="og:title" content="Bada Tomiwa Timothy | Personal Portfolio">
-  <meta property="og:description" content="Web Developer · Entrepreneur · Digital Marketer · Student Leader">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://badatomiwatimothy.vercel.app">
-  <title>Bada Tomiwa Timothy | Personal Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Bada Tomiwa Timothy",
-    "alternateName": "Tommy",
-    "jobTitle": ["Web Developer", "Entrepreneur", "Digital Marketer"],
-    "knowsAbout": ["HTML", "CSS", "JavaScript", "Web Development", "Digital Marketing", "Peer Tutoring"],
-    "url": "https://badatomiwatimothy.vercel.app"
-  }
-  </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bada Tomiwa Timothy | Web Developer, Entrepreneur & Digital Marketer</title>
+
+    <meta
+        name="description"
+        content="The personal portfolio of Bada Tomiwa Timothy, also known as Tommy, He is a web developer, entrepreneur, digital marketer and student leader."
+    >
+
+    <meta name="author" content="Bada Tomiwa Timothy">
+    <meta name="theme-color" content="#f5f3ee">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Bada Tomiwa Timothy | Personal Portfolio">
+    <meta
+        property="og:description"
+        content="Meet Tommy — web developer, entrepreneur, digital marketer and student leader."
+    >
+    <meta
+        property="og:url"
+        content="https://badatomiwatimothy.vercel.app"
+    >
+    <meta
+        property="og:image"
+        content="https://badatomiwatimothy.vercel.app/portrait.jpg"
+    >
+
+    <link rel="canonical" href="https://badatomiwatimothy.vercel.app">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Bada Tomiwa Timothy",
+        "alternateName": "Tommy",
+        "url": "https://badatomiwatimothy.vercel.app",
+        "jobTitle": [
+            "Web Developer",
+            "Entrepreneur",
+            "Digital Marketer"
+        ],
+        "description": "Computer Science student, web developer, digital marketer and student leader at Federal Polytechnic Offa.",
+        "knowsAbout": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Web Development",
+            "Digital Marketing",
+            "Entrepreneurship",
+            "Peer Tutoring"
+        ]
+    }
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
 </head>
+
 <body>
-  <header class="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Bada Tomiwa Timothy home">BTT<span>.</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
-        <span></span><span></span>
-      </button>
-      <div class="nav-links" id="navLinks">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#work">Projects</a>
-        <a href="#leadership">Leadership</a>
-        <a class="nav-cta" href="#contact">Get in touch <span>↗</span></a>
-      </div>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero section" id="home">
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <p class="eyebrow"><span class="eyebrow-line"></span> PERSONAL PORTFOLIO · NIGERIA</p>
-          <h1>Bada Tomiwa<br><span>Timothy.</span></h1>
-          <p class="hero-role">Web Developer <i>·</i> Entrepreneur <i>·</i> Digital Marketer</p>
-          <p class="hero-intro">I build for the web, explore digital opportunities, and help people learn. I’m passionate about technology, growth, leadership and sharing knowledge.</p>
-          <div class="hero-actions">
-            <a class="button button-light" href="#work">Explore my work <span>↘</span></a>
-            <a class="text-link" href="#about">More about me</a>
-          </div>
-          <div class="hero-meta">
-            <div><strong>03</strong><span>Core technologies</span></div>
-            <div><strong>2026</strong><span>Mr NACOS</span></div>
-            <div><strong>12 MAR</strong><span>Birthday</span></div>
-          </div>
-        </div>
-        <div class="hero-visual reveal">
-          <div class="portrait-frame">
-            <img src="portrait.jpg" alt="Bada Tomiwa Timothy wearing a brown suit" class="hero-portrait">
-          </div>
-          <div class="portrait-note"><span class="note-dot"></span> Curious mind. Practical builder.</div>
-          <div class="vertical-word">TOMMY · BTT</div>
-        </div>
-      </div>
-      <div class="hero-bottom container"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 05</span></div>
-    </section>
+    <!-- PAGE LOADER / PROGRESS -->
+    <div class="page-progress" id="pageProgress"></div>
 
-    <section class="intro-strip">
-      <div class="container strip-inner">
-        <span>THINK</span><b>✳</b><span>BUILD</span><b>✳</b><span>LEARN</span><b>✳</b><span>SHARE</span>
-      </div>
-    </section>
 
-    <section class="section about-section" id="about">
-      <div class="container two-col">
-        <div class="section-heading reveal">
-          <p class="eyebrow">01 / ABOUT ME</p>
-          <h2>A little about<br><span>who I am.</span></h2>
-        </div>
-        <div class="about-content reveal">
-          <p class="lead">I’m Bada Tomiwa Timothy, popularly known as Tommy — a Computer Science student, web developer and digital entrepreneur.</p>
-          <p>I enjoy turning ideas into useful digital experiences. My web development work focuses on HTML, CSS and JavaScript. Beyond building, I enjoy helping others understand what they are learning and supporting my classmates through tutorials.</p>
-          <p>I’m currently studying in the School of Computing, Department of Computer Science, at Federal Polytechnic Offa.</p>
-          <div class="info-grid">
-            <div><span>Also known as</span><strong>Tommy</strong></div>
-            <div><span>Birthday</span><strong>March 12</strong></div>
-            <div><span>Institution</span><strong>Federal Polytechnic Offa</strong></div>
-            <div><span>Department</span><strong>Computer Science</strong></div>
-          </div>
-        </div>
-      </div>
-    </section>
+    <!-- HEADER -->
+    <header class="site-header" id="siteHeader">
+        <nav class="nav container" aria-label="Main navigation">
 
-    <section class="section skills-section" id="skills">
-      <div class="container">
-        <div class="section-heading centered reveal">
-          <p class="eyebrow">02 / WHAT I DO</p>
-          <h2>Skills, interests<br><span>& direction.</span></h2>
-        </div>
-        <div class="skill-grid">
-          <article class="skill-card reveal"><span class="card-index">01</span><div class="skill-icon">&lt;/&gt;</div><h3>Web Development</h3><p>Building and styling web pages with HTML, CSS and JavaScript.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
-          <article class="skill-card reveal"><span class="card-index">02</span><div class="skill-icon">↗</div><h3>Digital Marketing</h3><p>Digital promotion, outreach and online community growth.</p><div class="tags"><span>Promotion</span><span>Outreach</span><span>Communities</span></div></article>
-          <article class="skill-card reveal"><span class="card-index">03</span><div class="skill-icon">✳</div><h3>Peer Tutoring</h3><p>Organising class tutorials and helping classmates work through difficult course topics.</p><div class="tags"><span>Teaching</span><span>Collaboration</span></div></article>
-          <article class="skill-card reveal"><span class="card-index">04</span><div class="skill-icon">◇</div><h3>Entrepreneurship</h3><p>Exploring business ideas and opportunities in the digital space.</p><div class="tags"><span>Business</span><span>Growth</span></div></article>
-        </div>
-      </div>
-    </section>
+            <a href="#home" class="brand" aria-label="Tommy home">
+                Tommy<span>.</span>
+            </a>
 
-    <section class="section work-section" id="work">
-      <div class="container">
-        <div class="section-heading row-heading reveal">
-          <div><p class="eyebrow">03 / SELECTED WORK</p><h2>Things I’ve<br><span>put together.</span></h2></div>
-          <p class="heading-side">A selection of public and practice projects. Some other projects remain private.</p>
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="navLinks"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#about">About</a>
+                <a href="#expertise">Expertise</a>
+                <a href="#work">Projects</a>
+                <a href="#journey">Journey</a>
+                <a href="https://wa.me/2348106181279" class="nav-contact" target="_blank" rel="noopener noreferrer">
+                Let's talk <span>↗</span>
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+
+            <div class="container hero-layout">
+               
+                <div class="hero-content">
+
+                    <p class="hero-kicker">
+                        WEB DEVELOPER
+                        <span>·</span>
+                        DIGITAL MARKETER
+                        <span>·</span>
+                        ENTREPRENEUR
+                        </p>
+
+                    <h1>
+                        Building ideas.
+                        <span>Creating impact.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        I'm Bada Tomiwa Timothy, popularly known as Tommy.
+                        A web developer, entrepreneur and digital marketer
+                        with an interest in technology, creative thinking
+                        and meaningful growth.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a href="#work" class="button button-dark">
+                            Explore my work
+                            <span>↗</span>
+                        </a>
+
+                        <a href="#about" class="button button-outline">
+                            Get to know me
+                        </a>
+
+                    </div>
+
+
+                </div>
+
+
+                <div class="hero-image-wrap">
+
+                    <div class="hero-image-frame">
+
+                        <img
+                            src="portrait.jpg"
+                            alt="Portrait of Bada Tomiwa Timothy"
+                            class="hero-image"
+                            fetchpriority="high"
+                        >
+
+                    </div>
+
+
+                </div>
+
+            </div>
+        
+
+
+            
+
+        </section>
+
+
+        
+<!-- ABOUT -->
+<section class="section about-section" id="about">
+
+    <div class="container about-layout">
+
+        <div class="about-content" data-reveal>
+
+            <h2 class="section-title">
+                A little about me.
+                <span>My journey, my interests.</span>
+            </h2>
+
+            <p class="about-lead">
+                My name is Tommy, and I'm a Computer Science student
+                with a strong interest in technology and the digital world.
+                I enjoy building websites, learning new things and finding
+                ways to turn ideas into something useful.
+            </p>
+
+            <p>
+                Beyond coding, I'm interested in entrepreneurship,
+                digital marketing and leadership. I also enjoy sharing
+                what I know with others, especially when it comes to
+                helping my classmates understand difficult topics.
+            </p>
+
+            <p>
+                I'm currently studying at Federal Polytechnic Offa,
+                where I'm building my knowledge in Computer Science.
+                I'm still learning, improving my skills and taking on
+                opportunities that help me grow both personally and
+                professionally.
+            </p>
+
+            <div class="about-facts">
+
+                <div class="fact">
+                    <span>Full name:</span>
+                    <strong>Bada Tomiwa Timothy</strong>
+                </div>
+
+                <div class="fact">
+                    <span>Also known as:</span>
+                    <strong>Tommy</strong>
+                </div>
+
+                <div class="fact">
+                    <span>Institution:</span>
+                    <strong>Federal Polytechnic Offa</strong>
+                </div>
+
+                <div class="fact">
+                    <span>Department:</span>
+                    <strong>Computer Science</strong>
+                </div>
+
+                <div class="fact">
+                    <span>School:</span>
+                    <strong>School of Computing</strong>
+                </div>
+
+                <div class="fact">
+                    <span>Birthday:</span>
+                    <strong>March 12</strong>
+                </div>
+
+            </div>
+
         </div>
+
+    </div>
+
+</section>
+
+
+
+        
+<!-- MY SKILLS -->
+<section class="section expertise-section" id="expertise">
+
+    <div class="container">
+
+        <div class="section-heading" data-reveal>
+
+            <div>
+                <h2 class="section-title">
+                    My Skills.
+                </h2>
+            </div>
+
+        </div>
+
+        <div class="expertise-grid">
+
+            <article class="expertise-card" data-reveal>
+
+                <div class="expertise-icon">&lt;/&gt;</div>
+
+                <h3>Web Development</h3>
+
+                <p>
+                    I build websites using HTML, CSS and JavaScript.
+                    I enjoy working on how a website looks, how it
+                    works and how it feels across different devices.
+                    I'm always looking for ways to improve my coding.
+                </p>
+
+                <div class="tag-list">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+            </article>
+
+
+            <article class="expertise-card" data-reveal>
+
+
+                <div class="expertise-icon">↗</div>
+
+                <h3>Digital Marketing</h3>
+
+                <p>
+                    I'm involved in online promotion, outreach and
+                    helping communities grow. I enjoy finding ways
+                    to connect projects with the right audience
+                    and make their online presence more visible.
+                </p>
+
+                <div class="tag-list">
+                    <span>Promotion</span>
+                    <span>Outreach</span>
+                    <span>Community Growth</span>
+                </div>
+
+            </article>
+
+
+            <article class="expertise-card" data-reveal>
+
+                <div class="expertise-icon">◇</div>
+
+                <h3>Entrepreneurship</h3>
+
+                <p>
+                    I'm interested in business and the process of
+                    turning ideas into something meaningful.
+                    I enjoy exploring opportunities, thinking
+                    creatively and learning how to build value.
+                </p>
+
+                <div class="tag-list">
+                    <span>Business</span>
+                    <span>Ideas</span>
+                    <span>Opportunity</span>
+                </div>
+
+            </article>
+
+
+            <article class="expertise-card" data-reveal>
+
+                <div class="expertise-icon">✳</div>
+
+                <h3>Peer Tutoring</h3>
+
+                <p>
+                    I enjoy helping my classmates learn.
+                    Through tutorials and discussions, I share
+                    what I understand and help others work through
+                    topics they find difficult.
+                </p>
+
+                <div class="tag-list">
+                    <span>Tutorials</span>
+                    <span>Teaching</span>
+                    <span>Knowledge Sharing</span>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+        
+<!-- SELECTED WORK -->
+<section class="section work-section" id="work">
+
+    <div class="container">
+
+        <div class="section-heading work-heading" data-reveal>
+
+            <div>
+
+                <h2 class="section-title">
+                    Work that
+                    speaks.
+                </h2>
+            </div>
+
+        </div>
+
+
         <div class="project-list">
-          <article class="project-card reveal">
-            <div class="project-number">01</div>
-            <div class="project-main"><p class="project-type">EDUCATIONAL WEBSITE</p><h3>Donsitech</h3><p>A beginner-friendly introduction to HTML, organised into theory sessions with practical screenshots to support learning.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
-            <a class="project-link" href="https://donsitech.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Visit Donsitech">↗</a>
-          </article>
-          <article class="project-card reveal">
-            <div class="project-number">02</div>
-            <div class="project-main"><p class="project-type">PRACTICE / DEMO PROJECT</p><h3>Tommy’s Profile</h3><p>A simple personal webpage exercise featuring an introduction, about section, hobbies, a personal goal and an external learning link.</p><div class="tags"><span>HTML</span><span>Practice</span><span>Personal page</span></div></div>
-            <span class="project-link project-private" aria-label="Practice project">↗</span>
-          </article>
-        </div>
-        <p class="private-note">I also work on other websites and projects that I choose to keep confidential.</p>
-      </div>
-    </section>
 
-    <section class="section leadership-section" id="leadership">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">04 / LEADERSHIP & COMMUNITY</p>
-          <h2>Lead, serve<br><span>and share.</span></h2>
-        </div>
-        <div class="leadership-grid">
-          <article class="feature-card reveal">
-            <div class="feature-photo"><img src="mr-nacos-day.jpg" alt="Bada Tomiwa Timothy with the NACOS coordinator and Miss NACOS on the day his Mr NACOS election victory was announced"></div>
-            <div class="feature-body"><p class="project-type">ELECTED STUDENT TITLE · 2026</p><h3>Mr NACOS</h3><p>Elected Mr NACOS in 2026 through a student election. This photograph was taken on the day the result was announced, alongside the NACOS coordinator and Miss NACOS.</p></div>
-          </article>
-          <article class="feature-card reveal">
-            <div class="feature-photo"><img src="matriculation-day.jpg" alt="Bada Tomiwa Timothy on his matriculation day at Federal Polytechnic Offa"></div>
-            <div class="feature-body"><p class="project-type">ACADEMIC MILESTONE</p><h3>Matriculation</h3><p>A milestone in my academic journey at Federal Polytechnic Offa, where I study Computer Science in the School of Computing.</p></div>
-          </article>
-        </div>
-        <div class="class-rep-panel reveal">
-          <div class="rep-mark">CR<span>.</span></div>
-          <div><p class="project-type">CLASS REPRESENTATIVE · ONGOING</p><h3>Supporting my classmates</h3><p>I serve as the class representative for my set. I also organise and deliver class tutorials, helping classmates understand courses and topics they find difficult. I believe learning is better when we make progress together.</p></div>
-        </div>
-      </div>
-    </section>
+            <article class="project-card" data-reveal>
 
-    <section class="section profile-section">
-      <div class="container profile-grid">
-        <div class="section-heading reveal"><p class="eyebrow">05 / PERSONAL SNAPSHOT</p><h2>More than<br><span>the work.</span></h2></div>
-        <div class="profile-details reveal">
-          <div class="profile-line"><span>Current focus</span><strong>Computer Science & Web Development</strong></div>
-          <div class="profile-line"><span>Core technologies</span><strong>HTML · CSS · JavaScript</strong></div>
-          <div class="profile-line"><span>Leadership</span><strong>Mr NACOS 2026 · Class Representative</strong></div>
-          <div class="profile-line"><span>Interests</span><strong>Technology · Teaching · Entrepreneurship</strong></div>
-          <div class="profile-line"><span>Estimated net worth</span><strong>Approximately $5,000*</strong></div>
-          <p class="disclaimer">*A self-reported estimate supplied by me, based on the stated value of balances, business interests and other assets. It is not an independently verified financial valuation and may change over time.</p>
+                <div class="project-count"></div>
+
+                <div class="project-details">
+
+                    <p class="project-category">LEARNING PLATFORM</p>
+
+                    <h3>Donsitech</h3>
+
+                    <p>
+                        Donsitech is a website I built for people who
+                        are just getting started with HTML. I wanted
+                        to make learning easier by explaining the basics
+                        in a simple way and showing practical examples
+                        with screenshots along the way.
+                    </p>
+
+                    <div class="tag-list">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Education</span>
+                    </div>
+
+                </div>
+
+                <a
+                    href="https://donsitech.vercel.app"
+                    class="project-arrow"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Visit Donsitech"
+                >
+                    ↗
+                </a>
+
+            </article>
+
+
+            <article class="project-card" data-reveal>
+
+                <div class="project-count"></div>
+
+                <div class="project-details">
+
+                    <p class="project-category">PERSONAL WEBSITE</p>
+
+                    <h3>Tommy's Profile</h3>
+
+                    <p>
+                        This is one of my personal practice projects.
+                        I used it to put together a webpage about myself,
+                        including who I am, the things I enjoy doing,
+                        my personal goals and a few things I'm learning.
+                    </p>
+
+                    <div class="tag-list">
+                        <span>HTML</span>
+                        <span>Practice</span>
+                        <span>Personal Webpage</span>
+                    </div>
+
+                </div>
+
+                <span class="project-status">PERSONAL PROJECT</span>
+
+            </article>
+
         </div>
-      </div>
-    </section>
 
-    <section class="contact-section" id="contact">
-      <div class="container contact-inner reveal">
-        <p class="eyebrow">LET’S CONNECT</p>
-        <h2>Have an idea?<br><span>Let’s talk.</span></h2>
-        <p>For web projects, digital collaboration, learning and other opportunities, you can reach out.</p>
-        <p class="contact-placeholder">Contact links can be added when you’re ready to make them public.</p>
-        <a class="button button-light" href="https://donsitech.vercel.app" target="_blank" rel="noopener noreferrer">Explore Donsitech <span>↗</span></a>
-      </div>
-    </section>
-  </main>
 
-  <footer class="footer">
-    <div class="container footer-inner"><a class="brand" href="#home">BTT<span>.</span></a><p>© <span id="year"></span> Bada Tomiwa Timothy. Built with intention.</p><a href="#home" class="back-top">Back to top ↑</a></div>
-  </footer>
-  <script src="script.js"></script>
+        <p class="private-project-note">
+            I have worked on other projects and client jobs too,
+            but not everything is available to share publicly.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+        
+<!-- LEADERSHIP AND JOURNEY -->
+<section class="section journey-section" id="journey">
+
+    <div class="container">
+
+        <div class="section-heading" data-reveal>
+
+            <div>
+
+                <h2 class="section-title">
+                    My journey
+                    so far.
+                </h2>
+            </div>
+
+        </div>
+
+
+        <div class="journey-grid">
+
+
+            <article class="journey-card" data-reveal>
+
+                <div class="journey-photo">
+                    <img
+                        src="matriculation-day.jpg"
+                        alt="Bada Tomiwa Timothy on matriculation day at Federal Polytechnic Offa"
+                        loading="lazy"
+                    >
+                </div>
+
+                <div class="journey-content">
+
+                    <p class="project-category">
+                        MY ACADEMIC JOURNEY
+                    </p>
+
+                    <h3>Matriculation Day</h3>
+
+                    <p>
+                        This was the day I officially began my journey
+                        at Federal Polytechnic Offa as a Computer Science
+                        student. It was a special moment for me and one
+                        I'll always remember as part of my time in school.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="journey-card" data-reveal>
+
+                <div class="journey-photo">
+                    <img
+                        src="mr-nacos-day.jpg"
+                        alt="Bada Tomiwa Timothy with the Success Team coordinator and Miss NACOS on the day his election victory was announced"
+                        loading="lazy"
+                    >
+                </div>
+
+                <div class="journey-content">
+
+                    <p class="project-category">
+                        STUDENT LEADERSHIP · 2026
+                    </p>
+
+                    <h3>Mr NACOS</h3>
+
+                    <p>
+                        In 2026, I was elected Mr NACOS through a student
+                        election. It was a proud moment for me, and I'm
+                        grateful for the opportunity to represent my
+                        fellow students and take on this responsibility.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <div class="leadership-note" data-reveal>
+
+            <div class="leadership-mark">CR<span>.</span></div>
+
+            <div class="leadership-copy">
+
+                <p class="project-category">
+                    CLASS REPRESENTATIVE · ONGOING
+                </p>
+
+                <h3>Helping my classmates learn and grow.</h3>
+
+                <p>
+                    I'm also the class representative for my set.
+                    Apart from representing my classmates, I organise
+                    tutorials and explain topics that some of them
+                    find difficult. I enjoy sharing what I know because
+                    learning becomes easier when we help one another.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+
+    <div class="container contact-layout">
+
+        <div class="contact-heading" data-reveal>
+
+            <h2>
+                Have something
+                <span>in mind?</span>
+            </h2>
+
+            <p>
+                Whether you need a website, help with online promotion,
+                have a business idea or simply want to work together,
+                I'd be happy to hear from you. Feel free to reach out
+                and let's talk.
+            </p>
+
+        </div>
+
+
+        <div class="contact-panel" data-reveal>
+
+            <p class="contact-small-label">THINGS WE CAN TALK ABOUT</p>
+
+            <ul>
+                <li>Website design and development</li>
+                <li>Digital marketing and online promotion</li>
+                <li>Business ideas and collaborations</li>
+                <li>Learning, tutorials and sharing knowledge</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+
+    <div class="container contact-action" data-reveal>
+
+        <a
+            href="https://wa.me/2348106181279"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="button button-dark contact-button"
+        >
+            CONTACT ME NOW
+            <span>↗</span>
+        </a>
+
+    </div>
+
+</section>
+
+
+
+    <!-- FOOTER -->
+<footer class="site-footer">
+
+    <div class="container footer-top">
+
+        <a href="#home" class="footer-brand">
+            Tommy<span>.</span>
+        </a>
+
+        <a href="#home" class="back-to-top">
+            Back to top ↑
+        </a>
+
+    </div>
+
+    <!-- SOCIAL MEDIA LINKS -->
+    <div class="footer-socials">
+
+        <a href="https://wa.me/2348106181279" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+        <a href="https://www.facebook.com/share/1QsixmqNRt/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="https://www.instagram.com/badatomiwaa/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="https://www.tiktok.com/@tommy_badguy" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+            <i class="fa-brands fa-tiktok"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/bada-tomiwa" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+
+        <a href="https://x.com/bada_tomiwaa" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+            <i class="fa-brands fa-x-twitter"></i>
+        </a>
+
+    </div>
+
+    <div class="container footer-bottom">
+
+        <p>
+            © <span id="currentYear"></span>
+            Bada Tomiwa Timothy. All rights reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+    <script src="script.js"></script>
+
 </body>
 </html>
