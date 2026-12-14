@@ -2234,3 +2234,78 @@ button:focus-visible {
         font-size: 16px;
     }
 }
+
+/* =========================================
+   DESKTOP FONT SIZE ADJUSTMENTS
+   Mobile settings remain unchanged
+========================================= */
+
+@media (min-width: 761px) {
+
+    /* A LITTLE ABOUT ME */
+
+    .about-content .section-title {
+        font-size: clamp(46px, 5.5vw, 74px);
+        letter-spacing: -3px;
+    }
+
+    .about-lead {
+        font-size: 19px;
+        line-height: 1.8;
+    }
+
+    .about-content > p:not(.about-lead) {
+        font-size: 15px;
+        line-height: 1.85;
+    }
+
+    /* PERSONAL DETAILS */
+
+    .about-facts .fact span {
+        font-size: 14px;
+    }
+
+    .about-facts .fact strong {
+        font-size: 17px;
+    }
+
+
+    /* MY SKILLS / INTERESTS */
+
+    .expertise-card h3 {
+        font-size: 22px;
+    }
+
+    .expertise-card p {
+        font-size: 14px;
+        line-height: 1.85;
+    }
+
+    .expertise-card .tag-list span {
+        font-size: 12px;
+    }
+
+
+    /* MY JOURNEY */
+
+    .journey-section .section-title {
+        font-size: clamp(40px, 5vw, 62px);
+    }
+
+    .journey-content .project-category,
+    .leadership-copy .project-category {
+        font-size: 12px;
+    }
+
+    .journey-content h3,
+    .leadership-copy h3 {
+        font-size: 24px;
+    }
+
+    .journey-content > p:not(.project-category),
+    .leadership-copy > p:not(.project-category) {
+        font-size: 14px;
+        line-height: 1.85;
+    }
+
+}
