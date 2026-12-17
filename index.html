@@ -54,41 +54,91 @@
         content="https://badatomiwatimothy.vercel.app/portrait.jpg"
     >
 
-    <!-- PERSON STRUCTURED DATA -->
-    <script type="application/ld+json">
+
+<!-- GOOGLE STRUCTURED DATA: PERSONAL IDENTITY -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Bada Tomiwa Timothy",
-        "alternateName": "Tommy",
-        "url": "https://badatomiwatimothy.vercel.app/",
-        "image": "https://badatomiwatimothy.vercel.app/portrait.jpg",
-        "mainEntityOfPage": "https://badatomiwatimothy.vercel.app/",
-        "jobTitle": [
-            "Web Developer",
-            "Entrepreneur",
-            "Digital Marketer"
-        ],
-        "description": "Computer Science student, web developer, digital marketer and student leader at Federal Polytechnic Offa.",
-        "knowsAbout": [
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "Web Development",
-            "Digital Marketing",
-            "Entrepreneurship",
-            "Peer Tutoring"
-        ],
-        "sameAs": [
-            "https://www.facebook.com/share/1QsixmqNRt/?mibextid=wwXIfr",
-            "https://www.instagram.com/badatomiwaa/",
-            "https://www.tiktok.com/@tommy_badguy",
-            "https://www.linkedin.com/in/bada-tomiwa",
-            "https://x.com/bada_tomiwaa",
-            "https://github.com/tommark112"
-        ]
+      "@type": "Person",
+      "@id": "https://badatomiwatimothy.vercel.app/#person",
+      "name": "Bada Tomiwa Timothy",
+      "givenName": "Tomiwa Timothy",
+      "familyName": "Bada",
+      "alternateName": [
+        "Tommy",
+        "Bada Tomiwa"
+      ],
+      "url": "https://badatomiwatimothy.vercel.app/",
+      "image": "https://badatomiwatimothy.vercel.app/portrait.jpg",
+      "mainEntityOfPage": {
+        "@id": "https://badatomiwatimothy.vercel.app/#webpage"
+      },
+      "description": "Bada Tomiwa Timothy, popularly known as Tommy, is a Computer Science student, web developer, digital marketer and student leader at Federal Polytechnic Offa, Nigeria.",
+      "jobTitle": [
+        "Web Developer",
+        "Digital Marketer",
+        "Entrepreneur"
+      ],
+      "affiliation": {
+        "@type": "EducationalOrganization",
+        "name": "Federal Polytechnic Offa",
+        "department": {
+          "@type": "Organization",
+          "name": "Department of Computer Science"
+        }
+      },
+      "award": "Mr NACOS 2026",
+      "knowsAbout": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Web Development",
+        "Digital Marketing",
+        "Entrepreneurship",
+        "Peer Tutoring",
+        "Computer Science"
+      ],
+      "sameAs": [
+        "https://www.facebook.com/share/1QsixmqNRt/?mibextid=wwXIfr",
+        "https://www.instagram.com/badatomiwaa/",
+        "https://www.tiktok.com/@tommy_badguy",
+        "https://www.linkedin.com/in/bada-tomiwa",
+        "https://x.com/bada_tomiwaa",
+        "https://github.com/tommark112"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://badatomiwatimothy.vercel.app/#website",
+      "url": "https://badatomiwatimothy.vercel.app/",
+      "name": "Bada Tomiwa Timothy | Tommy",
+      "publisher": {
+        "@id": "https://badatomiwatimothy.vercel.app/#person"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://badatomiwatimothy.vercel.app/#webpage",
+      "url": "https://badatomiwatimothy.vercel.app/",
+      "name": "Bada Tomiwa Timothy | Official Personal Portfolio",
+      "isPartOf": {
+        "@id": "https://badatomiwatimothy.vercel.app/#website"
+      },
+      "about": {
+        "@id": "https://badatomiwatimothy.vercel.app/#person"
+      },
+      "mainEntity": {
+        "@id": "https://badatomiwatimothy.vercel.app/#person"
+      },
+      "inLanguage": "en"
     }
-    </script>
+  ]
+}
+</script>
+
 
     <!-- GOOGLE FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -174,8 +224,8 @@
                         </p>
 
                     <h1>
-                        Building ideas.
-                        <span>Creating impact.</span>
+                        Building ideas. Creating impact.
+                        <span>Bada Tomiwa Timothy</span>
                     </h1>
 
                     <p class="hero-description">
@@ -196,7 +246,7 @@
                         </a>
 
                         <a href="#about" class="button button-outline">
-                            Get to know me
+                            More about me
                         </a>
 
                     </div>
